@@ -9,7 +9,7 @@ import { InstallSection } from './components/sections/InstallSection';
 import { FAQ } from './components/sections/FAQ';
 import { SEOConfig } from './components/seo/SEOConfig';
 
-import { DOWNLOAD_URL } from './constants';
+import { DOWNLOAD_TARGET } from './platform';
 
 const App = () => {
 
@@ -63,13 +63,13 @@ const App = () => {
       {/* Mobile Fixed Download Button */}
       <div className="md:hidden fixed bottom-6 left-6 right-6 z-50">
         <motion.a 
-          href={DOWNLOAD_URL}
-          download
+          href={DOWNLOAD_TARGET.href}
+          download={DOWNLOAD_TARGET.isFile || undefined}
           whileTap={{ scale: 0.95 }}
           className="pointer w-full bg-brand py-4 rounded-xl flex items-center justify-center gap-3 font-bold shadow-2xl shadow-brand/40 no-underline text-white"
         >
           <Download size={20} />
-          Download .exe
+          {DOWNLOAD_TARGET.label}
         </motion.a>
       </div>
     </div>

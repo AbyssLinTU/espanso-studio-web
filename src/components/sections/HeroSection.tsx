@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Download, ChevronRight } from 'lucide-react';
-import { DOWNLOAD_URL } from '../../constants';
+import { DOWNLOAD_TARGET, PLATFORM } from '../../platform';
 interface HeroSectionProps {
   fadeInUp: any;
   spring: any;
@@ -47,19 +47,25 @@ export const HeroSection = ({ fadeInUp, spring }: HeroSectionProps) => {
       >
         <motion.a 
           id="download"
-          href={DOWNLOAD_URL}
-          download
+          href={DOWNLOAD_TARGET.href}
+          download={DOWNLOAD_TARGET.isFile || undefined}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           className="pointer group relative px-10 py-6 bg-brand hover:bg-indigo-600 rounded-[2rem] flex items-center gap-3 font-black text-xl transition-all duration-300 shadow-[0_20px_50px_-15px_rgba(99,102,241,0.6)]"
         >
           <Download size={24} />
-          Download .exe
+          {DOWNLOAD_TARGET.label}
           <ChevronRight size={24} className="opacity-0 group-hover:opacity-100 transition-opacity" />
         </motion.a>
         <span className="text-xs text-gray-500 font-mono tracking-widest uppercase">
           v1.1.0 | Native Rust Engine | Windows and Linux
         </span>
+        <a
+          href="#install"
+          className="text-xs text-gray-500 hover:text-white transition-colors underline underline-offset-4"
+        >
+          {PLATFORM === 'linux' ? 'Looking for Windows? See all install options' : 'Using Linux? See install options'}
+        </a>
       </motion.div>
     </section>
   );

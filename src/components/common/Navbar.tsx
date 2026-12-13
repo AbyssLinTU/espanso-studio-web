@@ -1,5 +1,5 @@
 import { Github, Download } from 'lucide-react';
-import { DOWNLOAD_URL } from '../../constants';
+import { DOWNLOAD_TARGET } from '../../platform';
 
 export const Navbar = () => {
   return (
@@ -16,7 +16,7 @@ export const Navbar = () => {
             <Github size={16} /> GitHub
           </a>
         </div>
-        <a href={DOWNLOAD_URL} download className="md:hidden">
+        <a href={DOWNLOAD_TARGET.href} download={DOWNLOAD_TARGET.isFile || undefined} className="md:hidden">
            <Download size={20} className="text-brand" />
         </a>
       </div>

@@ -2,8 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Download, Copy, Check, Terminal, Monitor } from 'lucide-react';
 import { DOWNLOAD_URL } from '../../constants';
-
-type Platform = 'windows' | 'linux';
+import { PLATFORM } from '../../platform';
 
 const RELEASES_URL = 'https://github.com/AbyssLinTU/espanso-studio/releases/latest';
 
@@ -59,7 +58,7 @@ const CopyBlock = ({ command }: { command: string }) => {
 };
 
 export const InstallSection = () => {
-  const [platform, setPlatform] = useState<Platform>('windows');
+  const [platform, setPlatform] = useState<'windows' | 'linux'>(PLATFORM === 'linux' ? 'linux' : 'windows');
 
   const tabClass = (active: boolean) =>
     `pointer flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold transition-all ${
