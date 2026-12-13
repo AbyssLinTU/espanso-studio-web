@@ -11,6 +11,7 @@ export const Navbar = () => {
         </div>
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
           <a href="#features" className="hover:text-white transition-colors">Features</a>
+          <a href="#install" className="hover:text-white transition-colors">Install</a>
           <a href="https://github.com/AbyssLinTU/espanso-studio" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-1">
             <Github size={16} /> GitHub
           </a>

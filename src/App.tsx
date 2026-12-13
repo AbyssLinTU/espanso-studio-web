@@ -5,6 +5,7 @@ import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
 import { HeroSection } from './components/sections/HeroSection';
 import { FeaturesSection } from './components/sections/FeaturesSection';
+import { InstallSection } from './components/sections/InstallSection';
 import { FAQ } from './components/sections/FAQ';
 import { SEOConfig } from './components/seo/SEOConfig';
 
@@ -47,6 +48,8 @@ const App = () => {
         <div className="h-20" /> {/* Spacer */}
 
         <FeaturesSection fadeInUp={fadeInUp} />
+
+        <InstallSection />
 
         <div className="h-24" />
 
