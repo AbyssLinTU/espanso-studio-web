@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Layers, Cpu } from 'lucide-react';
+import { Layers, Cpu, Bot, Terminal, Lock } from 'lucide-react';
 import { FeatureCard } from '../common/FeatureCard';
 import { BlueprintMockup } from '../mockups/BlueprintMockup';
 
@@ -43,6 +43,27 @@ export const FeaturesSection = ({ fadeInUp }: FeaturesSectionProps) => {
           className="md:col-span-4 md:row-span-1"
           title="Windows Scripting"
           desc="Optimized Python & Shell execution with automatic trigger clearing. No residual text."
+        />
+
+        <FeatureCard
+          icon={Bot}
+          className="md:col-span-4 md:row-span-1"
+          title="AI Assistant"
+          desc="Describe a macro in plain words. The assistant answers from the built-in docs, streams the reply and proposes a macro you apply in one click."
+        />
+
+        <FeatureCard
+          icon={Terminal}
+          className="md:col-span-4 md:row-span-1"
+          title="Linux Support"
+          desc="Native Linux config paths, a one-click Espanso installer and a setup script for build dependencies."
+        />
+
+        <FeatureCard
+          icon={Lock}
+          className="md:col-span-4 md:row-span-1"
+          title="Your Keys, Your Data"
+          desc="Any OpenAI-compatible provider or local Ollama. API keys stay in the OS keychain, chat history is never written to disk."
         />
       </div>
     </section>

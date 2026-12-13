@@ -23,6 +23,7 @@ Visual UI (Blueprint Editor / Quick Editor)
 - **Blueprint Editor**: Visual node-based editor to design complex Espanso triggers with variables, forms, scripts, and conditional logic — no YAML knowledge required.
 - **Quick Editor**: Fast inline editor for simple text replacement snippets with instant preview.
 - **Windows Scripting**: Optimized Python & Shell execution with automatic trigger clearing (no residual text artifacts).
+- **AI Assistant** (v1.1.0): chat that answers from the bundled docs, streams replies and proposes macros with an Apply button. Works with any OpenAI-compatible provider or local Ollama; keys stay in the OS keychain.
 - **Live Sync**: Changes are written directly to Espanso config files and reloaded instantly.
 - **Hybrid Workflow**: Seamlessly switch between Quick Mode and Blueprint Mode for the same snippet.
 
@@ -31,7 +32,7 @@ Visual UI (Blueprint Editor / Quick Editor)
 - **Frontend**: React (TypeScript) + Tailwind CSS, running in a Tauri WebView.
 - **Backend**: Rust (Tauri) handles file I/O, config management, and Espanso process control.
 - **Config Format**: Generates standard Espanso YAML (v2 format).
-- **Target Platform**: Windows (primary), macOS, Linux (planned).
+- **Target Platform**: Windows and Linux (v1.1.0), macOS planned.
 
 ## Supported Espanso Variable Types
 

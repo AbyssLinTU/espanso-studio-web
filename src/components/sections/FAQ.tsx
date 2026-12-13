@@ -22,7 +22,12 @@ const faqData: FAQItem[] = [
   {
     question: 'What operating systems does Espanso Studio support?',
     answer:
-      'The current release targets Windows (x64). macOS and Linux support is planned for future releases. The underlying Espanso engine supports all three platforms, and Espanso Studio is built with Tauri which is cross-platform by design.',
+      'Version 1.1.0 supports Windows and Linux. On Linux the app uses the standard Espanso config path and can install Espanso for you. macOS support is planned for a future release.',
+  },
+  {
+    question: 'Does Espanso Studio have an AI assistant?',
+    answer:
+      'Yes. Open the Assistant tab, ask how to build a macro and the answer streams in, grounded in the bundled documentation. When it proposes a macro, press Apply to open it in the editor. Add your own API key in Settings: any OpenAI-compatible provider works, including Gemini, OpenAI, OpenRouter and local Ollama. Keys are stored in your OS keychain and the chat is kept in memory only.',
   },
   {
     question: 'Is Espanso Studio free and open source?',

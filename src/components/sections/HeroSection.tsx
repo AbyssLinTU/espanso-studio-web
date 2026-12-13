@@ -14,7 +14,7 @@ export const HeroSection = ({ fadeInUp, spring }: HeroSectionProps) => {
         className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-semibold mb-6 uppercase tracking-wider"
       >
         <span className="w-2 h-2 rounded-full bg-brand animate-pulse" />
-        v1.0.2 is now available
+        v1.1.0 is now available: AI macro assistant and Linux support
       </motion.div>
       
       <motion.h1 
@@ -58,7 +58,7 @@ export const HeroSection = ({ fadeInUp, spring }: HeroSectionProps) => {
           <ChevronRight size={24} className="opacity-0 group-hover:opacity-100 transition-opacity" />
         </motion.a>
         <span className="text-xs text-gray-500 font-mono tracking-widest uppercase">
-          v1.0.2 | Native Rust Engine
+          v1.1.0 | Native Rust Engine | Windows and Linux
         </span>
       </motion.div>
     </section>

@@ -11,7 +11,7 @@ const structuredData = {
   url: 'https://abysslintu.github.io/espanso-studio-web/',
   downloadUrl:
     'https://github.com/AbyssLinTU/espanso-studio/releases/latest/download/EspansoStudio.exe',
-  softwareVersion: '1.0.0',
+  softwareVersion: '1.1.0',
   offers: {
     '@type': 'Offer',
     price: '0',
@@ -56,10 +56,18 @@ const faqStructuredData = {
     },
     {
       '@type': 'Question',
+      name: 'Does Espanso Studio have an AI assistant?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Version 1.1.0 adds an assistant that answers questions about Espanso and proposes macros you can apply in one click. It works with any OpenAI-compatible provider, including Gemini, OpenAI, OpenRouter and local Ollama.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'Does Espanso Studio work on macOS and Linux?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The Windows version is the primary focus right now, with macOS and Linux support planned for future releases. The underlying Espanso engine supports all platforms.',
+        text: 'Windows and Linux are supported as of version 1.1.0. macOS support is planned for a future release. The underlying Espanso engine supports all platforms.',
       },
     },
   ],
